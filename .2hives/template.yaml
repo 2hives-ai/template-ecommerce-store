@@ -1,0 +1,13 @@
+slug: ecommerce-store
+name: E-commerce store
+description: "Online retailer — catalog, orders, customer service, marketing, finance, platform."
+category: retail
+recommended_agents:
+  - catalog
+  - orders-fulfilment
+  - customer-service
+  - marketing
+  - finance
+  - platform-website
+icon: shopping-cart
+order: 100
