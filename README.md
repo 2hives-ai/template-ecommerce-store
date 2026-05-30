@@ -1,6 +1,6 @@
 # E-commerce store
 
-A starter project for an online retailer (Shopify, WooCommerce, BigCommerce, or custom). Six lanes covering catalog, orders, customer service, marketing, finance, platform.
+A starter Hive for an online retailer (Shopify, WooCommerce, BigCommerce, or custom). Six lanes covering catalog, orders, customer service, marketing, finance, platform.
 
 ## What's in this template
 
